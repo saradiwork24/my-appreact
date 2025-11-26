@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/my-appreact/static/css/main.efc9bf6c.css",
+    "main.js": "/my-appreact/static/js/main.24d8726e.js",
+    "static/js/453.117b0875.chunk.js": "/my-appreact/static/js/453.117b0875.chunk.js",
+    "index.html": "/my-appreact/index.html",
+    "main.efc9bf6c.css.map": "/my-appreact/static/css/main.efc9bf6c.css.map",
+    "main.24d8726e.js.map": "/my-appreact/static/js/main.24d8726e.js.map",
+    "453.117b0875.chunk.js.map": "/my-appreact/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.efc9bf6c.css",
+    "static/js/main.24d8726e.js"
+  ]
+}
